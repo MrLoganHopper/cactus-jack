@@ -171,6 +171,11 @@ function ProceduralFrame() {
   const [mx, my, mz] = c.mirrorPosition;
   return (
     <group name="cabin-frame">
+      {/* cabin floor: on tall (phone) screens the view reaches steeply down, and without it the
+          road under the car shows through below the dash */}
+      <mesh material={frameMat} position={[0, -0.7, (0.6 - c.frameDistance) / 2]} rotation={[-Math.PI / 2, 0, 0]} scale={[8, 0.6 + c.frameDistance, 1]}>
+        <planeGeometry />
+      </mesh>
       {/* scaled about the eye in the final segment: the windshield starts small and opens up */}
       <group ref={holeRig} name="windshield-hole">
         <mesh name="windshield-frame" geometry={frame} material={frameMat} position={[0, 0, -c.frameDistance]} renderOrder={-1} />
