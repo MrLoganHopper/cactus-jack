@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "neutral-lookdev",
+  "atmosphere": { "background": "#1A1D20", "fogColor": "#1A1D20", "fogDensity": 0.006 },
+  "lighting": { "hemiSky": "#5A5F66", "hemiGround": "#1A1C1E", "hemiIntensity": 0.9, "dirColor": "#FFFFFF", "dirIntensity": 0.6 },
+  "post": {
+    "enabled": true,
+    "graded": false,
+    "exposure": 1.0,
+    "toneMapping": "aces",
+    "bloomEnabled": false,
+    "vignetteEnabled": false,
+    "grainEnabled": false
+  }
+}

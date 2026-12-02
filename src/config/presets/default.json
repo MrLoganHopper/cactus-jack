@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "name": "default",
+  "drive": {
+    "startDelay": 2.6,
+    "cruiseSpeed": 18,
+    "turnSpeed": 10,
+    "acceleration": 2.5,
+    "braking": 3.5,
+    "maxLateralOffset": 1,
+    "steeringDamping": 6,
+    "lateralReturnDamping": 3,
+    "wheelMaxAngle": 0.85,
+    "turnWheelGain": 26,
+    "wheelDamping": 5,
+    "visualYawGain": 0.6,
+    "decisionWindow": 160,
+    "decisionDistance": 25,
+    "junctionRecenterDistance": 12
+  },
+  "route": {
+    "seed": 42,
+    "junctionCount": 3,
+    "minSegmentsBetweenJunctions": 1,
+    "maxSegmentsBetweenJunctions": 1,
+    "terminalLeadInCount": 1,
+    "moduleWeights": {
+      "open": 1.3,
+      "corridor": 1,
+      "underpass": 2,
+      "elevated": 0.9,
+      "tunnel": 0.7,
+      "desolate": 0.5
+    },
+    "allowRepeats": false,
+    "reserveDesolateForFinale": true,
+    "behindCount": 1,
+    "aheadCount": 2,
+    "autoBufferFromFog": true
+  },
+  "world": {
+    "straightLength": 180,
+    "roadWidth": 7.2,
+    "grass": false,
+    "laneOffset": 1.8,
+    "junctionSize": 28,
+    "shoulderWidth": 2.4,
+    "laneMarkings": true,
+    "markingColor": "#B9B39E",
+    "edgeMarkingColor": "#8F8B7C",
+    "markingWidth": 0.15,
+    "dashLength": 3,
+    "dashGap": 6,
+    "connectorLength": 70,
+    "connectorFadeAt": 42,
+    "modules": {
+      "open": {
+        "posts": false,
+        "postInterval": 30,
+        "terrainTint": "#29392D",
+        "distantSpans": 2
+      },
+      "corridor": {
+        "wallHeight": 9,
+        "wallOffset": 1.4,
+        "panelSpacing": 6
+      },
+      "underpass": {
+        "bridgeCount": 4,
+        "deckHeight": 7.5,
+        "pillarSpacing": 9,
+        "skewDeg": 28
+      },
+      "elevated": {
+        "terrainDrop": 14,
+        "barrierHeight": 1.1,
+        "distantSpans": 3
+      },
+      "tunnel": {
+        "ceilingHeight": 6.5,
+        "halfWidth": 6.5,
+        "lampInterval": 15,
+        "lampBrightness": 1,
+        "galleryChance": 0.5
+      },
+      "desolate": {
+        "fogMultiplier": 1.35,
+        "vegetationDensity": 0.6,
+        "lightInterval": 90
+      },
+      "junction": {
+        "cornerProps": true,
+        "crosswalks": false
+      }
+    },
+    "structures": {
+      "flyoverChance": 0.75,
+      "flyoversPerModule": 2,
+      "viaductChance": 0.7,
+      "pierSpacing": 30,
+      "minHeight": 9.5,
+      "maxHeight": 34,
+      "curveAmount": 1,
+      "underDeckLamps": true
+    }
+  },
+  "camera": {
+    "fov": 65,
+    "fitAspect": 1.7777777777777777,
+    "eye": [
+      -0.37,
+      1.22,
+      0.15
+    ],
+    "pitchDeg": -2,
+    "yawDeg": 0,
+    "rollDeg": 0,
+    "shakeAmplitude": 0.006,
+    "suspensionHz": 1.4,
+    "suspensionDamping": 0.32,
+    "roadRoughness": 1,
+    "vibration": 1,
+    "jointBumps": 1,
+    "headBob": 1,
+    "bodyLean": 1,
+    "headSway": 1,
+    "steerLookDeg": 4,
+    "mouseLookYawDeg": 7,
+    "mouseLookPitchDeg": 3.5,
+    "turnRollDeg": 2,
+    "lookIntoTurn": 0.35,
+    "near": 0.08,
+    "far": 600,
+    "showInterior": true
+  },
+  "lighting": {
+    "hemiSky": "#263C58",
+    "hemiGround": "#0D1114",
+    "hemiIntensity": 1.1,
+    "dirColor": "#7F9CC4",
+    "dirIntensity": 0.5,
+    "dirPosition": [
+      -40,
+      80,
+      30
+    ],
+    "headlightMaster": 1,
+    "headlightLeft": {
+      "enabled": true,
+      "position": [
+        -0.72,
+        0.72,
+        -2.05
+      ],
+      "target": [
+        -1.2,
+        0,
+        -30
+      ],
+      "color": "#F2DCAD",
+      "intensity": 520,
+      "angle": 0.62,
+      "penumbra": 0.85,
+      "distance": 140,
+      "decay": 1.4,
+      "castShadow": true,
+      "shadowBias": -0.0004,
+      "shadowNormalBias": 0.04
+    },
+    "headlightRight": {
+      "enabled": true,
+      "position": [
+        0.72,
+        0.72,
+        -2.05
+      ],
+      "target": [
+        1.6,
+        0,
+        -30
+      ],
+      "color": "#F2DCAD",
+      "intensity": 520,
+      "angle": 0.62,
+      "penumbra": 0.85,
+      "distance": 140,
+      "decay": 1.4,
+      "castShadow": false,
+      "shadowBias": -0.0004,
+      "shadowNormalBias": 0.04
+    },
+    "practicalColor": "#D9A45C",
+    "practicalIntensity": 90,
+    "practicalDistance": 26,
+    "practicalDecay": 2,
+    "practicalPoolSize": 6,
+    "practicalEmissive": 6,
+    "dashboardGlow": 0.6
+  },
+  "atmosphere": {
+    "background": "#14263D",
+    "fogColor": "#1B2A38",
+    "fogDensity": 0.012,
+    "volumetric": true,
+    "heightFog": 0.012,
+    "heightFalloff": 6,
+    "beamScatter": 0.35,
+    "beamRange": 55,
+    "lampGlow": 0.6,
+    "lampGlowSize": 1.4,
+    "envIntensity": 0.5
+  },
+  "materials": {
+    "asphalt": "#1F2224",
+    "asphaltRoughness": 0.95,
+    "concrete": "#767970",
+    "concreteRoughness": 0.85,
+    "concreteDark": "#4A4D48",
+    "grass": "#29392D",
+    "grassRoughness": 1,
+    "dryGrass": "#6B6658",
+    "shoulder": "#2E302C",
+    "cabin": "#121416",
+    "cabinDark": "#08090A",
+    "cabinRoughness": 0.65,
+    "noiseAmount": 0.22,
+    "noiseScale": 0.35,
+    "weathering": 0.65,
+    "grime": 0.55,
+    "bump": 0.6,
+    "seamSpacing": 1.25,
+    "formwork": 1,
+    "wetness": 0.5,
+    "roadWear": 0.6,
+    "cracks": 0.5,
+    "concreteTextureUrl": "",
+    "asphaltTextureUrl": "",
+    "textureRepeat": 0.25
+  },
+  "post": {
+    "enabled": true,
+    "graded": true,
+    "exposure": 1.5,
+    "toneMapping": "aces",
+    "contrast": 1.12,
+    "saturation": 0.85,
+    "lift": 0,
+    "gamma": 1,
+    "gain": 1,
+    "shadowTint": "#1E4A55",
+    "highlightTint": "#F2C98A",
+    "tintAmount": 0.25,
+    "bloomEnabled": true,
+    "bloomIntensity": 0.25,
+    "bloomThreshold": 0.85,
+    "bloomSmoothing": 0.2,
+    "vignetteEnabled": true,
+    "vignetteOffset": 0.3,
+    "vignetteDarkness": 0.4,
+    "grainEnabled": true,
+    "grainAmount": 0.35,
+    "grainSize": 1.6,
+    "grainSpeed": 24,
+    "grainLuminanceResponse": 0.6,
+    "multisampling": 4
+  },
+  "quality": {
+    "preset": "medium",
+    "dpr": 1.5,
+    "shadows": true,
+    "shadowMapSize": 1024
+  },
+  "ending": {
+    "seed": 1,
+    "entrySpeed": 12,
+    "brakeDistance": 38,
+    "stopZ": -86,
+    "slabSize": [
+      1.1,
+      2.6,
+      0.4
+    ],
+    "slabYawDeg": 10,
+    "cubePosition": [
+      -2.72,
+      0,
+      -96.1
+    ],
+    "cubeColor": "#8A8C84",
+    "cubeRoughness": 0.88,
+    "approachLength": 62,
+    "approachStartWidth": 7.2,
+    "approachEndWidth": 3.2,
+    "fieldColor": "#2B3B2E",
+    "background": "#101F31",
+    "fogColor": "#132029",
+    "fogDensity": 0.01,
+    "hemiSky": "#2A4260",
+    "hemiGround": "#0D1114",
+    "hemiIntensity": 1.1,
+    "moonColor": "#8FA8CC",
+    "moonIntensity": 0.8,
+    "moonPosition": [
+      -60,
+      70,
+      -140
+    ],
+    "distantStructures": true,
+    "exposureOffset": -0.1,
+    "headlightScale": 0.22,
+    "fadeOut": 0.4,
+    "fadeIn": 0.5,
+    "freezeOnHold": true,
+    "grass": false,
+    "productName": "The Slab",
+    "productPrice": "$899",
+    "exitDistance": 70,
+    "windshieldOpen": 0.55,
+    "finalEye": [
+      0,
+      1.45,
+      0.15
+    ],
+    "finalPitchDeg": 7,
+    "frameDistance": 2.4,
+    "frameHalfWidth": 2.31,
+    "frameTop": 0.49,
+    "frameBottom": -0.89,
+    "frameColor": "#040506",
+    "textUrl": "/textures/slab-text.png",
+    "textOffset": [
+      2.57,
+      -0.49,
+      -7
+    ],
+    "textWidth": 3.5,
+    "textTiltDeg": 12,
+    "textFloat": 0.04,
+    "button": true,
+    "buttonUrl": "/textures/slab-button.png",
+    "buttonOffset": [
+      1.77,
+      -1.92,
+      -7
+    ],
+    "buttonSize": 0.4,
+    "endLogoWidth": 0.16,
+    "orbitX": 0.35,
+    "orbitY": 0.18,
+    "orbitFocus": 10
+  },
+  "cabin": {
+    "frameDistance": 0.85,
+    "windowLeft": -0.84,
+    "windowRight": 0.9,
+    "windowTop": 0.25,
+    "windowBottom": -0.27,
+    "windowTopRadius": 0.05,
+    "windowBottomRadius": 0.1,
+    "frameColor": "#040506",
+    "pillarSlant": 0.14,
+    "dashCurve": 0.02,
+    "binnacleWidth": 0.46,
+    "binnacleHeight": 0.05,
+    "logoUrl": "/textures/cactus-jack-logo.png",
+    "logoWidth": 0.055,
+    "logoMargin": 0.03,
+    "logoOpacity": 0.9,
+    "mirror": true,
+    "mirrorPosition": [
+      0.04,
+      0.11,
+      -0.62
+    ],
+    "mirrorWidth": 0.27,
+    "mirrorHeight": 0.075,
+    "ornament": false,
+    "wiper": false,
+    "wiperStart": [
+      -0.2,
+      -0.26,
+      -0.83
+    ],
+    "wiperEnd": [
+      -0.5,
+      0.2,
+      -0.83
+    ],
+    "wheelPosition": [
+      -0.27,
+      -0.27,
+      -0.55
+    ],
+    "wheelTiltDeg": -24,
+    "wheelRadius": 0.19,
+    "wheelThickness": 0.024,
+    "gaugePosition": [
+      -0.27,
+      -0.31,
+      -0.72
+    ],
+    "gaugeWidth": 0.34,
+    "screenPosition": [
+      0.1,
+      -0.33,
+      -0.7
+    ],
+    "screenWidth": 0.22,
+    "screenTiltDeg": -18,
+    "screenBlur": 2.6,
+    "screenGlow": 16,
+    "glowColor": "#FF2A1C",
+    "accentColor": "#3BFF6A",
+    "glowIntensity": 2.2,
+    "glowLight": 0.12
+  },
+  "audio": {
+    "enabled": true,
+    "autoplay": true,
+    "volume": 0.7,
+    "pauseWithExperience": true,
+    "fadeAtEnding": false,
+    "playlistUrl": "/audio/playlist.json",
+    "engineStartUrl": "/audio/engine-start.mp3",
+    "engineVolume": 0.7,
+    "radioVolume": 0.12,
+    "endVolume": 4,
+    "radioAmount": 1,
+    "radioDropouts": 0.45,
+    "radioStatic": 0.35
+  },
+  "assets": {
+    "carInterior": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": false,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "steeringWheel": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": false,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "roadStraight": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "junction": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "retainingWall": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": true,
+      "receiveShadow": true,
+      "fit": "box",
+      "materialOverrides": {}
+    },
+    "bridgeDeck": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": true,
+      "receiveShadow": true,
+      "fit": "box",
+      "materialOverrides": {}
+    },
+    "pillar": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": true,
+      "receiveShadow": true,
+      "fit": "height",
+      "materialOverrides": {}
+    },
+    "tunnelShell": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "box",
+      "materialOverrides": {}
+    },
+    "barrier": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "streetLamp": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "concreteCube": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": true,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "grass": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "roadMarking": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "box",
+      "materialOverrides": {}
+    },
+    "moduleOpen": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleCorridor": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleUnderpass": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleElevated": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleTunnel": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleDesolate": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleJunction": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "moduleConnector": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    },
+    "destinationSet": {
+      "url": "",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "castShadow": false,
+      "receiveShadow": true,
+      "fit": "none",
+      "materialOverrides": {}
+    }
+  }
+}

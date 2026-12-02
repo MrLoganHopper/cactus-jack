@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "with-my-models",
+  "assets": {
+    "concreteCube": { "url": "/models/cube.glb", "castShadow": true, "receiveShadow": true },
+    "carInterior": { "url": "/models/interior.glb", "materialOverrides": { "Dashboard": "cabinDark" } },
+    "steeringWheel": { "url": "/models/wheel.glb" },
+    "pillar": { "url": "/models/pillar.glb", "scale": [1, 1, 1] }
+  }
+}

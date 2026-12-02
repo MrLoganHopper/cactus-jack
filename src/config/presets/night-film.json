@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "name": "night-film",
+  "drive": { "cruiseSpeed": 18, "maxLateralOffset": 1 },
+  "route": { "seed": 42, "junctionCount": 3, "aheadCount": 2 },
+  "camera": { "fov": 65, "eye": [-0.37, 1.25, 0.15], "shakeAmplitude": 0.008 },
+  "atmosphere": { "background": "#14263D", "fogColor": "#1B2A38", "fogDensity": 0.014 },
+  "lighting": { "hemiIntensity": 0.95, "dirIntensity": 0.4, "practicalIntensity": 110 },
+  "post": {
+    "enabled": true,
+    "graded": true,
+    "exposure": 1.45,
+    "contrast": 1.22,
+    "saturation": 0.78,
+    "lift": 0,
+    "shadowTint": "#174A57",
+    "highlightTint": "#F5C27E",
+    "tintAmount": 0.38,
+    "bloomIntensity": 0.35,
+    "bloomThreshold": 0.8,
+    "vignetteDarkness": 0.55,
+    "grainAmount": 0.5,
+    "grainSize": 1.8
+  }
+}

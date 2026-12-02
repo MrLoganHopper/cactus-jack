@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "name": "heavy-fog",
+  "atmosphere": {
+    "background": "#575757",
+    "fogColor": "#575757",
+    "fogDensity": 0.014,
+    "volumetric": true,
+    "heightFog": 0.018,
+    "heightFalloff": 6,
+    "beamScatter": 0.3,
+    "beamRange": 45,
+    "lampGlow": 0.55,
+    "lampGlowSize": 1.0,
+    "envIntensity": 0.6
+  },
+  "lighting": {
+    "hemiSky": "#5E5E5E",
+    "hemiGround": "#0D0D0D",
+    "hemiIntensity": 0.3,
+    "dirColor": "#BDBDBD",
+    "dirIntensity": 0.08,
+    "headlightLeft": {
+      "color": "#EDEDED",
+      "intensity": 220,
+      "penumbra": 1,
+      "angle": 0.74,
+      "decay": 1.2
+    },
+    "headlightRight": {
+      "color": "#EDEDED",
+      "intensity": 220,
+      "penumbra": 1,
+      "angle": 0.74,
+      "decay": 1.2
+    },
+    "practicalColor": "#D6D6D6",
+    "practicalIntensity": 40,
+    "practicalDistance": 26,
+    "practicalEmissive": 3,
+    "dashboardGlow": 0.4
+  },
+  "materials": {
+    "asphalt": "#2C2E31",
+    "concrete": "#62666B",
+    "concreteDark": "#474A4F",
+    "grass": "#3F4642",
+    "shoulder": "#3A3C3F",
+    "cabin": "#121212",
+    "cabinDark": "#080808",
+    "weathering": 0.35,
+    "grime": 0.3,
+    "bump": 0.3,
+    "wetness": 0.1,
+    "roadWear": 0.4,
+    "cracks": 0.35,
+    "dryGrass": "#6E726F",
+    "noiseAmount": 0.12
+  },
+  "world": {
+    "markingColor": "#9A9A9A",
+    "edgeMarkingColor": "#858585"
+  },
+  "cabin": {
+    "glowColor": "#E6E6E6",
+    "accentColor": "#FFFFFF",
+    "glowIntensity": 1.6,
+    "glowLight": 0.06
+  },
+  "post": {
+    "exposure": 1.3,
+    "contrast": 1.06,
+    "saturation": 0,
+    "lift": 0,
+    "shadowTint": "#808080",
+    "highlightTint": "#808080",
+    "tintAmount": 0,
+    "bloomIntensity": 0.3,
+    "bloomThreshold": 0.85,
+    "vignetteDarkness": 0.45,
+    "grainAmount": 0.4,
+    "grainSize": 1.7
+  },
+  "ending": {
+    "background": "#575757",
+    "fogColor": "#575757",
+    "fogDensity": 0.016,
+    "cubeColor": "#8A8A8A",
+    "fieldColor": "#1A1A1A",
+    "hemiSky": "#5E5E5E",
+    "hemiGround": "#0D0D0D",
+    "hemiIntensity": 0.3,
+    "moonColor": "#BDBDBD",
+    "moonIntensity": 0.15,
+    "headlightScale": 0.12
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "fog-interchange",
+  "atmosphere": { "background": "#2B2C2E", "fogColor": "#3F3E3B", "fogDensity": 0.019 },
+  "lighting": {
+    "hemiSky": "#6E6C66",
+    "hemiGround": "#1C1C1B",
+    "hemiIntensity": 1.05,
+    "dirColor": "#B9B5AC",
+    "dirIntensity": 0.25,
+    "practicalColor": "#ECE0C6",
+    "practicalIntensity": 150,
+    "practicalDistance": 34,
+    "practicalEmissive": 9
+  },
+  "materials": { "concrete": "#6F6D67", "concreteDark": "#4C4B47", "weathering": 0.8, "grime": 0.6 },
+  "post": {
+    "exposure": 1.7,
+    "contrast": 1.1,
+    "saturation": 0.55,
+    "shadowTint": "#3C454B",
+    "highlightTint": "#E6D2B4",
+    "tintAmount": 0.22,
+    "bloomIntensity": 0.45,
+    "bloomThreshold": 0.7,
+    "vignetteDarkness": 0.5,
+    "grainAmount": 0.42
+  }
+}

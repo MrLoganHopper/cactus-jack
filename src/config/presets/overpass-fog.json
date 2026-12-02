@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "name": "overpass-fog",
+  "drive": {
+    "cruiseSpeed": 14,
+    "turnSpeed": 8
+  },
+  "route": {
+    "moduleWeights": {
+      "open": 1.0,
+      "corridor": 0.6,
+      "underpass": 2.4,
+      "elevated": 1.0,
+      "tunnel": 0.4,
+      "desolate": 0.6
+    }
+  },
+  "world": {
+    "markingColor": "#A3A7AB",
+    "edgeMarkingColor": "#8B9095",
+    "markingWidth": 0.14,
+    "dashLength": 3,
+    "dashGap": 9,
+    "modules": {
+      "underpass": {
+        "bridgeCount": 3,
+        "skewDeg": 40
+      },
+      "junction": {
+        "approachSigns": true
+      }
+    },
+    "structures": {
+      "flyoverChance": 0.9,
+      "flyoversPerModule": 2,
+      "viaductChance": 0.85,
+      "pierSpacing": 18,
+      "minHeight": 13,
+      "maxHeight": 30,
+      "curveAmount": 0.35,
+      "underDeckLamps": false,
+      "plainColumns": 0.75,
+      "viaductGapMin": 1,
+      "viaductGapMax": 5,
+      "minSkewDeg": 17,
+      "gantryChance": 0.3
+    }
+  },
+  "camera": {
+    "fov": 68,
+    "pitchDeg": 1.5,
+    "shakeAmplitude": 0.003,
+    "turnRollDeg": 1.2
+  },
+  "lighting": {
+    "hemiSky": "#A7B0BE",
+    "hemiGround": "#1E2023",
+    "hemiIntensity": 0.5,
+    "dirColor": "#C9D0DA",
+    "dirIntensity": 0.1,
+    "dirPosition": [
+      60,
+      120,
+      -80
+    ],
+    "headlightMaster": 0.02,
+    "headlightLeft": {
+      "color": "#DDE2E6",
+      "angle": 0.75,
+      "penumbra": 1
+    },
+    "headlightRight": {
+      "color": "#DDE2E6",
+      "angle": 0.75,
+      "penumbra": 1
+    },
+    "practicalColor": "#C8CDD3",
+    "practicalIntensity": 20,
+    "practicalEmissive": 0.6,
+    "dashboardGlow": 0.3
+  },
+  "atmosphere": {
+    "background": "#C6D0DF",
+    "fogColor": "#B4BDCA",
+    "fogDensity": 0.007,
+    "volumetric": true,
+    "heightFog": 0.016,
+    "heightFalloff": 10,
+    "beamScatter": 0.04,
+    "beamRange": 30,
+    "beamFocus": 3,
+    "lampGlow": 0,
+    "lampGlowSize": 1,
+    "envIntensity": 0.2,
+    "skyGradient": 1,
+    "fogHorizon": "#C6D0DF",
+    "fogZenith": "#8E96A3",
+    "fogGround": "#727883",
+    "horizonY": 0.04,
+    "glowAmount": 0.15,
+    "glowAzimuthDeg": 35,
+    "glowElevationDeg": 8,
+    "canopyDarken": 0.35,
+    "canopyAmbient": 0.3,
+    "drift": 0.25,
+    "driftScale": 0.025,
+    "windSpeed": 1
+  },
+  "materials": {
+    "asphalt": "#2C2E31",
+    "concrete": "#62666B",
+    "concreteDark": "#474A4F",
+    "grass": "#3F4642",
+    "dryGrass": "#6E726F",
+    "shoulder": "#3A3C3F",
+    "cabin": "#16171A",
+    "cabinDark": "#0E0F11",
+    "noiseAmount": 0.12,
+    "weathering": 0.35,
+    "grime": 0.3,
+    "bump": 0.3,
+    "wetness": 0.1,
+    "roadWear": 0.4,
+    "cracks": 0.35
+  },
+  "post": {
+    "exposure": 1.35,
+    "toneMapping": "neutral",
+    "contrast": 1.0,
+    "saturation": 0.3,
+    "lift": 0.08,
+    "liftTint": "#7C8088",
+    "gamma": 1.05,
+    "gain": 0.8,
+    "shadowTint": "#5A5C5F",
+    "highlightTint": "#A9B7CC",
+    "tintAmount": 0.45,
+    "bloomEnabled": true,
+    "bloomIntensity": 0.12,
+    "bloomThreshold": 0.35,
+    "bloomSmoothing": 0.6,
+    "vignetteEnabled": true,
+    "vignetteOffset": 0.35,
+    "vignetteDarkness": 0.25,
+    "grainEnabled": true,
+    "grainAmount": 0.22,
+    "grainSize": 1.15,
+    "grainSpeed": 24,
+    "grainLuminanceResponse": 0.2,
+    "grainChroma": 0.2,
+    "softness": 0.3,
+    "printFade": 0.05
+  },
+  "cabin": {
+    "windowTop": 0.34,
+    "windowTopRadius": 0.06,
+    "frameColor": "#0E0F11",
+    "glowIntensity": 0.9,
+    "glowLight": 0.03,
+    "mirrorReflection": 0.6
+  },
+  "ending": {
+    "background": "#C6D0DF",
+    "fogColor": "#B4BDCA",
+    "fogDensity": 0.01,
+    "hemiSky": "#A7B0BE",
+    "hemiGround": "#1E2023",
+    "hemiIntensity": 0.5,
+    "moonColor": "#C9D0DA",
+    "moonIntensity": 0.1,
+    "moonPosition": [
+      60,
+      120,
+      -80
+    ],
+    "cubeColor": "#4A4E53",
+    "fieldColor": "#3F4642",
+    "distantScale": 0.5,
+    "exposureOffset": -0.1,
+    "headlightScale": 0.5
+  }
+}
